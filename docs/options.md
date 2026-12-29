@@ -631,3 +631,5 @@ about your project (name and website) so we can add an entry for you.
     *   Extensions: 1394
 
 See also the language guide, part 1.
+
+See also the language guide, part 2.
